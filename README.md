@@ -197,33 +197,9 @@ Al finalizar la ejecución, se generarán automáticamente:
 - `graficos/matriz_confusion_normalizada.png` y `graficos/curvas_entrenamiento.png`.
 - `metricas/resultados.json` con accuracy, sensibilidad, especificidad y F1 por clase.
 
----
-
-## 📚 Citación Científica / Citation
-
-Si este código, modelo o metodología le resulta de utilidad en su investigación, por favor cite el artículo:
-
-```bibtex
-@inproceedings{ibanez2026cervical,
-  title     = {Detecci{\'o}n Automatizada de Lesiones Intraepiteliales Cervicales mediante el Algoritmo EfficientNetB0 y T{\'e}cnicas de Inteligencia Artificial Explicable (XAI)},
-  author    = {G{\'o}mez L{\'o}pez, Ximena Itzel and Somohano Maldonado, Axel Daniel and Cueto Aguilar, Omar Alexis and Hern{\'a}ndez Santiz, Georgina and Pedrero De La Cruz, Oscar Jose Maria and Ib{\'a}{\~n}ez Nang{\"u}el{\'u}, Christian Roberto},
-  booktitle = {Memorias del Congreso Internacional de Investigaci{\'o}n en Mecatr{\'o}nica, Computaci{\'o}n y Tecnolog{\'i}as de la Informaci{\'o}n (CIMCYT 2026)},
-  year      = {2026},
-  publisher = {Universidad Polit{\'e}cnica de Chiapas},
-  address   = {Suchiapa, Chiapas, M{\'e}xico}
-}
-```
 
 ---
 
-## 👥 Autores y Agradecimientos
-
-- **Ximena Itzel Gómez López** — Universidad Politécnica de Chiapas
-- **Axel Daniel Somohano Maldonado** — Universidad Politécnica de Chiapas
-- **Omar Alexis Cueto Aguilar** — Universidad Politécnica de Chiapas
-- **Georgina Hernández Santiz** — Universidad Politécnica de Chiapas
-- **Oscar Jose Maria Pedrero De La Cruz** — Universidad Politécnica de Chiapas
-- **Christian Roberto Ibáñez Nangüelú** *(Investigador Responsable / Correspondencia: `cribn@ib.upchiapas.edu.mx`)*
 
 Los autores agradecen al **Grupo de Investigación en Dispositivos Biomédicos Inteligentes** y a la **Universidad Politécnica de Chiapas** por el respaldo técnico y de infraestructura, así como al **Tecnológico Nacional de México** por el financiamiento a través de la convocatoria PRODEP 2023.
 
