@@ -200,11 +200,6 @@ Al finalizar la ejecución, se generarán automáticamente:
 
 ---
 
-
-Los autores agradecen al **Grupo de Investigación en Dispositivos Biomédicos Inteligentes** y a la **Universidad Politécnica de Chiapas** por el respaldo técnico y de infraestructura, así como al **Tecnológico Nacional de México** por el financiamiento a través de la convocatoria PRODEP 2023.
-
----
-
 ## 📄 Licencia
 
 Este proyecto se distribuye bajo la licencia **MIT**. Consulte el archivo [LICENSE](LICENSE) para más detalles.
